@@ -1,2 +1,2 @@
 run:
-	gcc sock_init.c -o sock_init
+	gcc tcp_client.c -o tcp_client
